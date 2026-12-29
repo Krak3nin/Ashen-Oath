@@ -1,0 +1,1 @@
+Not much to say, really - the game was made solo in 3 months by a student at ONTU. The code is written in C#, and the assets were grabbed from all over the place, hahaha. It was built as a stepping stone for learning, not for sale or any other use.
